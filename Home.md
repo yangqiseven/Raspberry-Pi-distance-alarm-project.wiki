@@ -68,6 +68,13 @@ In this circuit, we also need a LED to be the alarm, so that we connect the posi
 Finally our circuit will be like this following:
 ![final](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/18010598_446866345663728_3870252680396075715_n.jpg?oh=40ae086a21fc93ad28f5afa4d314bbfa&oe=5980EDB8)
 
+
+## Window display
+I designed a window base on Qt-creater software, and the window shows following:
+
+![display](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/18033476_446913775658985_2386852417869252248_n.jpg?oh=d27267df54f51cd4de0130cac6ead8b9&oe=5993B55D)
+
+
 ## Application
 
 When we finish this ultrasonic distance sensors device, it could be used in many places to helping people. 
