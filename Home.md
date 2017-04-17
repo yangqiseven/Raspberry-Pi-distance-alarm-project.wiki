@@ -53,7 +53,7 @@ The calculate when R1 is 1kΩ as shows following:
 Then, we create the circuit as we designed.
 ![connect](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17917422_446410355709327_3178558124572420_o.jpg?oh=dd703462ab18cf81273cbe2433293dff&oe=597DB8CE)
 
-图片：：电阻连线：
+
 
 
 ### Timing diagram
