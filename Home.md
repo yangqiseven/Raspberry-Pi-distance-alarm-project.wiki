@@ -48,9 +48,11 @@ So that we could do the math calculate:
 
 Our input voltage (5V) and our required output voltage (3.3V), we can use a combination of resistors to achieve the reduction. We have 10kΩ, 1kΩ and 220Ω resistors. When we use the 220Ω as the R1, the R2 = 427Ω, and when we use the 1kΩ resistor as the R1, the R2 = 1941Ω. So, we choose the 1kΩ as the R1 due to the less error.
 The calculate when R1 is 1kΩ as shows following:
+
 ![my](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/17991807_446497829033913_5842703353881360604_n.jpg?oh=84965e61f011c9a121fb6148bc675ab4&oe=59908C91)
 
 Then, we create the circuit as we designed.
+
 ![connect](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17917422_446410355709327_3178558124572420_o.jpg?oh=dd703462ab18cf81273cbe2433293dff&oe=597DB8CE)
 
 
@@ -63,10 +65,10 @@ The Timing diagram is shown below that you just need to supply one 10 uS pulse o
 
 In this circuit, we also need a LED to be the alarm, so that we connect the positive of LED to one GPIO pin and the negative of the LED connect to the ground pin.
 
-So our circuit will be like this following:
+Finally our circuit will be like this following:
+![final](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/18010598_446866345663728_3870252680396075715_n.jpg?oh=40ae086a21fc93ad28f5afa4d314bbfa&oe=5980EDB8)
 
-
-##Application
+## Application
 
 When we finish this ultrasonic distance sensors device, it could be used in many places to helping people. 
 For example, the reason driving me to do this device is that the car's reversing radar is not easy to use when I parking my car into my own private garage.
