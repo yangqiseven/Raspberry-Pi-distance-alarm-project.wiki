@@ -65,7 +65,6 @@ In this circuit, we also need a LED to be the alarm, so that we connect the posi
 
 So our circuit will be like this following:
 
-图片：整体：
 
 ##Application
 
